@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>theenzo's links</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #0d1117;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 24px;
+            border: 3px solid #7289da;
+            margin-bottom: 15px;
+            object-fit: cover;
+            /* Тень, чтобы фото "отрывалось" от фона */
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            color: #ffffff;
+        }
+
+        .link-card {
+            display: block;
+            background: #21262d;
+            color: white;
+            text-decoration: none;
+            padding: 16px;
+            margin-bottom: 12px;
+            border-radius: 12px;
+            transition: 0.2s ease;
+            border: 1px solid #30363d;
+            font-weight: 500;
+        }
+
+        .link-card:hover {
+            background: #30363d;
+            transform: translateY(-2px);
+            border-color: #7289da;
+        }
+
+        .youtube:hover { color: #ff0000; }
+        .tiktok:hover { color: #00f2ea; }
+        .steam:hover { color: #66c0f4; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://i.pinimg.com/736x/6c/76/12/6c761200a3d51d3477bc3dec0404725a.jpg" alt="Avatar" class="avatar">
+        
+        <h1>@theenzohn</h1>
+
+        <a href="https://www.youtube.com/@SNQTHEENZO" target="_blank" class="link-card youtube">YouTube</a>
+        <a href="https://www.tiktok.com/@theenzohn" target="_blank" class="link-card tiktok">TikTok</a>
+        <a href="https://steamcommunity.com/profiles/76561199392731776/" target="_blank" class="link-card steam">Steam</a>
+           </div>
+
+</body>
+</html>
